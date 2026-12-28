@@ -22,13 +22,13 @@ const vehicles = [
     name: "BMW X5",
     tag: "Turbo Diesel · Promotional listing",
     price: "KSh 10.8M",
-    image: "/images/00045d9a-1762-4abc-becf-ef10be41c186.webp",
+    image: "/images/00045d9a-1762-4abc-befc-ef10be41c186.webp",
     message: "Hello Hani Car Deals, I'm interested in the BMW X5 advertised at KSh 10.8M. Please confirm availability and details.",
   },
   {
     name: "Mitsubishi Pajero",
     tag: "SUV · Rear view",
-    image: "/images/28f89ad1-0290-46ea-beb7-408362e4bbbf.webp",
+    image: "/images/28f89ad1-0290-46ea-beb7-408362e4ebbf.webp",
     message: "Hello Hani Car Deals, I'd like more details about the Mitsubishi Pajero.",
   },
   {
