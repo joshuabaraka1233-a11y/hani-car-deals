@@ -4,11 +4,39 @@ import { useMemo, useState } from "react";
 
 const phoneNumber = "254717886884";
 const whatsapp = (message: string) => `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-const categories = [
-  { name: "Luxury Sedans", tag: "Refined comfort", image: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=85", message: "Hello Hani Car Deals, I'm interested in luxury sedans. Please share your available cars, prices and details." },
-  { name: "Premium SUVs", tag: "Space & presence", image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85", message: "Hello Hani Car Deals, I'm interested in premium SUVs. Please share your available cars, prices and details." },
-  { name: "Executive Cars", tag: "Everyday distinction", image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85", message: "Hello Hani Car Deals, I'm interested in executive cars. Please share your available cars, prices and details." },
-  { name: "Performance", tag: "Made to move", image: "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=85", message: "Hello Hani Car Deals, I'm interested in performance cars. Please share your available cars, prices and details." },
+
+const vehicles = [
+  {
+    name: "Mitsubishi Pajero",
+    tag: "SUV · Front view",
+    image: "/images/506803d5-9834-4436-9980-dac7d5f18f63.webp",
+    message: "Hello Hani Car Deals, I'm interested in the Mitsubishi Pajero. Please share its price and details.",
+  },
+  {
+    name: "Toyota Fielder",
+    tag: "Wagon · Rear view",
+    image: "/images/427f032d-7eb2-4463-b619-79caba9e6a43.webp",
+    message: "Hello Hani Car Deals, I'm interested in the Toyota Fielder. Please share its price and details.",
+  },
+  {
+    name: "BMW X5",
+    tag: "Turbo Diesel · Promotional listing",
+    price: "KSh 10.8M",
+    image: "/images/00045d9a-1762-4abc-becf-ef10be41c186.webp",
+    message: "Hello Hani Car Deals, I'm interested in the BMW X5 advertised at KSh 10.8M. Please confirm availability and details.",
+  },
+  {
+    name: "Mitsubishi Pajero",
+    tag: "SUV · Rear view",
+    image: "/images/28f89ad1-0290-46ea-beb7-408362e4bbbf.webp",
+    message: "Hello Hani Car Deals, I'd like more details about the Mitsubishi Pajero.",
+  },
+  {
+    name: "BMW X5",
+    tag: "SUV · Rear view",
+    image: "/images/d75946b7-499c-4da0-b76d-2317ee1ed8ad.webp",
+    message: "Hello Hani Car Deals, I'd like more details about the BMW X5.",
+  },
 ];
 
 function WhatsAppIcon({ size = 20 }: { size?: number }) {
@@ -17,33 +45,36 @@ function WhatsAppIcon({ size = 20 }: { size?: number }) {
 
 export default function Home() {
   const [search, setSearch] = useState("");
-  const visibleCategories = useMemo(() => categories.filter((item) => item.name.toLowerCase().includes(search.toLowerCase())), [search]);
+  const visibleVehicles = useMemo(
+    () => vehicles.filter((item) => item.name.toLowerCase().includes(search.toLowerCase())),
+    [search]
+  );
   const generalMessage = "Hello Hani Car Deals, I'm interested in purchasing a vehicle. Please share your available cars, prices and details.";
 
   return (
     <main>
       <div className="topbar"><span>YOUR NEXT DRIVE STARTS HERE</span><span>NGONG ROAD · NAIROBI, KENYA</span></div>
       <header className="navbar">
-        <a className="brand" href="#home" aria-label="Hani Car Deals home"><span className="brand-mark">H</span><span>HANI <b>CAR DEALS</b><small>DRIVE WITH CONFIDENCE</small></span></a>
-        <nav className="nav-links"><a href="#home">Home</a><a href="#about">About</a><a href="#collection">Collections</a><a href="#contact">Contact</a><a className="glass-button nav-cta" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer">Talk to us <span>↗</span></a></nav>
+        <a className="brand" href="#home" aria-label="Hani Car Deals home"><span className="brand-mark">H</span><span>HANI <b>CAR DEALS</b><small>YOUR TRUSTED CAR PARTNER</small></span></a>
+        <nav className="nav-links"><a href="#home">Home</a><a href="#about">About</a><a href="#collection">Vehicles</a><a href="#contact">Contact</a><a className="glass-button nav-cta" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer">Talk to us <span>↗</span></a></nav>
       </header>
 
       <section className="hero" id="home">
         <div className="hero-image" />
         <div className="hero-shade" />
-        <div className="hero-content"><p className="eyebrow">THE ART OF THE DRIVE</p><h1>DRIVE BEYOND<br/><em>ORDINARY.</em></h1><p className="hero-copy">Find a vehicle that matches your ambition. Discover your next drive with Hani Car Deals.</p><div className="hero-actions"><a className="glass-button gold-button" href="#collection">Explore collection <span>↗</span></a><a className="glass-button outline-button" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer"><WhatsAppIcon/> Enquire on WhatsApp</a></div></div>
-        <div className="hero-index"><span>01</span><i /> <span>04</span></div>
-        <div className="hero-caption">A BETTER DRIVE. A BETTER WAY.</div>
+        <div className="hero-content"><p className="eyebrow">WELCOME TO HANI CAR DEALS</p><h1>FIND YOUR<br/><em>PERFECT DRIVE.</em></h1><p className="hero-copy">Explore quality vehicles and speak directly with our team about availability, pricing and the right car for your journey.</p><div className="hero-actions"><a className="glass-button gold-button" href="#collection">Explore vehicles <span>↗</span></a><a className="glass-button outline-button" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer"><WhatsAppIcon/> Enquire on WhatsApp</a></div></div>
+        <div className="hero-index"><span>01</span><i /> <span>05</span></div>
+        <div className="hero-caption">HANI CAR DEALS · NAIROBI</div>
       </section>
 
-      <section className="intro section-wrap" id="about"><div className="section-kicker">01 / THE HANI EXPERIENCE</div><div className="intro-grid"><h2>More than a car.<br/><em>A feeling.</em></h2><div><p className="lead">The right vehicle changes how every journey feels.</p><p className="muted">At Hani Car Deals, we make it easier to take the next step towards a vehicle that suits your lifestyle. Speak with our team for current availability, pricing and details.</p><a className="text-link" href={whatsapp("Hello Hani Car Deals, I'd like to know more about your services.")} target="_blank" rel="noreferrer">GET IN TOUCH <span>↗</span></a></div></div></section>
+      <section className="intro section-wrap" id="about"><div className="section-kicker">01 / THE HANI EXPERIENCE</div><div className="intro-grid"><h2>Your next car.<br/><em>Your next journey.</em></h2><div><p className="lead">A confident choice starts with the right information.</p><p className="muted">Browse the vehicles featured below and contact Hani Car Deals for current availability, specifications, viewing arrangements and pricing.</p><a className="text-link" href={whatsapp("Hello Hani Car Deals, I'd like to know more about your vehicles.")} target="_blank" rel="noreferrer">GET IN TOUCH <span>↗</span></a></div></div></section>
 
-      <section className="collection section-wrap" id="collection"><div className="collection-head"><div><div className="section-kicker">02 / EXPLORE THE RANGE</div><h2>Find your <em>drive.</em></h2></div><p className="muted collection-note">Explore the categories and ask us about vehicles currently available.</p></div><div className="search-row"><label htmlFor="vehicle-search">EXPLORE CATEGORIES</label><input id="vehicle-search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Search vehicle categories..." /></div><div className="vehicle-grid">{visibleCategories.map((item, index) => <article className="vehicle-card" key={item.name}><div className="vehicle-photo" style={{ backgroundImage: `url('${item.image}')` }}><span className="card-number">0{index + 1}</span><a className="card-arrow" href={whatsapp(item.message)} target="_blank" rel="noreferrer" aria-label={`Enquire about ${item.name}`}>↗</a></div><div className="vehicle-info"><div><h3>{item.name}</h3><p>{item.tag}</p></div><a href={whatsapp(item.message)} target="_blank" rel="noreferrer" className="small-link">ENQUIRE ↗</a></div></article>)}</div>{visibleCategories.length === 0 && <p className="empty-state">No matching categories. Try another search.</p>}<p className="disclaimer">Images are illustrative and do not represent confirmed vehicle stock. Contact Hani Car Deals for current inventory and pricing.</p></section>
+      <section className="collection section-wrap" id="collection"><div className="collection-head"><div><div className="section-kicker">02 / FEATURED VEHICLES</div><h2>Explore the <em>collection.</em></h2></div><p className="muted collection-note">Interested in a vehicle? Send an enquiry and our team can share more information.</p></div><div className="search-row"><label htmlFor="vehicle-search">FIND A VEHICLE</label><input id="vehicle-search" value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Search vehicle name..." /></div><div className="vehicle-grid">{visibleVehicles.map((item, index) => <article className="vehicle-card" key={item.name + item.tag}><div className="vehicle-photo" style={{ backgroundImage: `url('${item.image}')` }}><span className="card-number">0{index + 1}</span><a className="card-arrow" href={whatsapp(item.message)} target="_blank" rel="noreferrer" aria-label={`Enquire about ${item.name}`}>↗</a></div><div className="vehicle-info"><div><h3>{item.name}</h3><p>{item.tag}{item.price ? ` · ${item.price}` : ""}</p></div><a href={whatsapp(item.message)} target="_blank" rel="noreferrer" className="small-link">ENQUIRE ↗</a></div></article>)}</div>{visibleVehicles.length === 0 && <p className="empty-state">No matching vehicles. Try another search.</p>}<p className="disclaimer">Vehicle details and availability should be confirmed directly with Hani Car Deals. The BMW X5 image displays an advertised price of KSh 10.8M; please confirm current pricing and availability.</p></section>
 
-      <section className="statement"><div className="statement-bg"/><div className="statement-inner"><p className="eyebrow">YOUR JOURNEY, YOUR CHOICE</p><h2>Ready for the<br/><em>next chapter?</em></h2><a className="glass-button gold-button" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer">Start a conversation <span>↗</span></a></div></section>
+      <section className="statement"><div className="statement-bg"/><div className="statement-inner"><p className="eyebrow">YOUR JOURNEY STARTS HERE</p><h2>Let's find the<br/><em>right vehicle.</em></h2><a className="glass-button gold-button" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer">Start a conversation <span>↗</span></a></div></section>
 
       <section className="contact section-wrap" id="contact"><div className="section-kicker">03 / FIND US</div><div className="contact-grid"><div><h2>Let's talk<br/><em>cars.</em></h2><p className="muted">Have a question or looking for something specific? Our team is one message away.</p><a className="glass-button gold-button" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer"><WhatsAppIcon/> Chat on WhatsApp</a></div><div className="contact-details"><div><span>CALL US</span><a href="tel:+254717886884">+254 717 886 884</a></div><div><span>VISIT US</span><p>Ngong Road, next to Five Africa Mall,<br/>Nairobi, Kenya</p></div><div><span>WHATSAPP</span><a href={whatsapp(generalMessage)} target="_blank" rel="noreferrer">Send us an enquiry ↗</a></div><a className="directions" href="https://www.google.com/maps/search/?api=1&query=Hani+Car+Deals+Ngong+Road+Nairobi" target="_blank" rel="noreferrer">GET DIRECTIONS ↗</a></div></div></section>
-      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">H</span><span>HANI <b>CAR DEALS</b><small>DRIVE WITH CONFIDENCE</small></span></a><p>© {new Date().getFullYear()} Hani Car Deals. All rights reserved.</p><a href="#home">BACK TO TOP ↑</a></footer>
+      <footer className="footer"><a className="brand footer-brand" href="#home"><span className="brand-mark">H</span><span>HANI <b>CAR DEALS</b><small>YOUR TRUSTED CAR PARTNER</small></span></a><p>© {new Date().getFullYear()} Hani Car Deals. All rights reserved.</p><a href="#home">BACK TO TOP ↑</a></footer>
       <a className="floating-whatsapp" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer" aria-label="Chat with Hani Car Deals on WhatsApp"><WhatsAppIcon size={27}/></a>
     </main>
   );
