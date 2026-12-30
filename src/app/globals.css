@@ -102,3 +102,9 @@
 }
 .statement-inner .glass-button:focus-visible,.contact-grid .glass-button:focus-visible{outline:2px solid #f1d38b;outline-offset:4px}
 @media(prefers-reduced-motion:reduce){.statement-inner .glass-button,.contact-grid .glass-button,.statement-inner .glass-button:before,.contact-grid .glass-button:before{transition:none}}
+
+/* Hani branded key visual in the closing call-to-action */
+.statement-bg{background-color:#0b2631;background-image:linear-gradient(90deg,rgba(7,27,35,.96) 0%,rgba(7,27,35,.84) 42%,rgba(7,27,35,.18) 100%),url('/images/hani-keys.webp');background-size:cover;background-position:center right;background-repeat:no-repeat}
+.statement-bg:after{background:linear-gradient(120deg,transparent 35%,rgba(230,184,92,.09) 70%,transparent 100%);opacity:.55}
+.statement-inner{position:relative;z-index:2}
+@media(max-width:760px){.statement-bg{background-image:linear-gradient(90deg,rgba(7,27,35,.92),rgba(7,27,35,.58)),url('/images/hani-keys.webp');background-position:58% center;background-size:auto 100%}}
