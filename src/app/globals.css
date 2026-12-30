@@ -223,3 +223,16 @@
   mix-blend-mode:multiply;
   filter:drop-shadow(0 16px 24px rgba(0,0,0,.28));
 }
+
+/* Final fix: let the key image blend with the section behind it.
+   Keep the blend mode on the image itself and remove the parent stacking filter. */
+.statement-keys{filter:none!important;isolation:auto!important}
+.statement-keys img{
+  mix-blend-mode:multiply!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  filter:drop-shadow(0 16px 22px rgba(0,0,0,.38))!important;
+}
