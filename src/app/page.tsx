@@ -99,7 +99,6 @@ export default function Home() {
         <div className="hero-shade" />
         <div className="hero-content"><p className="eyebrow">WELCOME TO HANI CAR DEALS</p><h1>FIND YOUR<br/><em>PERFECT DRIVE.</em></h1><p className="hero-copy">Explore quality vehicles and speak directly with our team about availability, pricing and the right car for your journey.</p><div className="hero-actions"><a className="glass-button gold-button" href="#collection">Explore vehicles <span>↗</span></a><a className="glass-button outline-button" href={whatsapp(generalMessage)} target="_blank" rel="noreferrer"><WhatsAppIcon/> Enquire on WhatsApp</a></div></div>
         <div className="hero-brand-emblem"><img src="/images/hani-logo.jpg" alt="Hani Car Deals logo" /></div>
-        <div className="hero-index"><span>01</span><i /> <span>05</span></div>
         <div className="hero-caption">HANI CAR DEALS · NAIROBI</div>
       </section>
 
