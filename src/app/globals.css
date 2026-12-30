@@ -193,3 +193,22 @@
   .navbar .nav-links>a:first-child,.navbar .nav-links>a:nth-child(2){display:none}
   .navbar .nav-links>a:not(.nav-cta){padding:8px 7px}
 }
+
+/* Hani-branded key fob image in the bottom statement section */
+.statement-keys img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:1/1;
+  object-fit:contain;
+  padding:10px;
+  border-radius:24px;
+  background:rgba(255,255,255,.96);
+  border:1px solid rgba(240,218,166,.55);
+  box-shadow:0 18px 42px rgba(0,0,0,.3),0 0 28px rgba(230,184,92,.12);
+  animation:keyFloat 5s ease-in-out infinite;
+}
+.statement-keys svg{display:none}
+@media(max-width:760px){
+  .statement-keys img{padding:7px;border-radius:18px}
+}
