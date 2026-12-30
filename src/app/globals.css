@@ -128,3 +128,11 @@
 .road-end{padding:100px 25px 110px;text-align:center;background:radial-gradient(ellipse at 50% 10%,rgba(230,184,92,.18),transparent 35%),linear-gradient(135deg,#102d38,#071c26)}.road-end>img{width:82px;height:82px;object-fit:contain;border-radius:50%;margin-bottom:24px}.road-end h2{margin:20px 0}.road-end>p:not(.road-kicker){font-size:12px;color:#b9c8c9;margin:20px 0 28px}.road-end>div{display:flex;justify-content:center;align-items:center;gap:28px;flex-wrap:wrap}.road-footer{padding:22px clamp(25px,8vw,120px);display:flex;justify-content:space-between;background:#071821;color:#91a2a4;font-size:8px;letter-spacing:1.7px}
 @media(max-width:760px){.road-topbar{height:70px;padding:0 18px}.road-hero{height:auto;min-height:650px;padding:90px 26px 110px}.road-hero h1{font-size:clamp(50px,13vw,75px)}.road-hero-stamp{width:135px;height:135px;right:7%;top:auto;bottom:100px;opacity:.78}.road-hero-stamp strong{font-size:17px}.road-hero-copy{max-width:78%}.road-hero-foot{left:25px;right:25px;font-size:7px}.road-intro,.road-care,.road-buying{grid-template-columns:1fr;gap:25px;padding:75px 26px}.road-section{padding:75px 22px}.journey-grid{grid-template-columns:1fr}.journey-art{height:190px}.road-section-heading{align-items:start;gap:15px;flex-direction:column}.road-end{padding:75px 22px}.road-footer{gap:15px;flex-wrap:wrap}.road-back{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.road-glass-button{transition:none}}
+
+/* Main-site entry to The Open Road editorial page */
+.nav-links .journal-nav-link{color:#f0c66f!important;border:1px solid rgba(230,184,92,.32);background:rgba(230,184,92,.07);border-radius:999px;padding:10px 13px!important;white-space:nowrap}
+.nav-links .journal-nav-link:hover{background:rgba(230,184,92,.18);box-shadow:0 0 18px rgba(230,184,92,.13)}
+.footer-extra-links{display:flex;align-items:center;gap:22px}
+.footer-extra-links a{font-size:9px;letter-spacing:1.2px;color:#e6bd6d;text-decoration:none;transition:color .2s}
+.footer-extra-links a:hover{color:#fff}
+@media(max-width:760px){.nav-links .journal-nav-link{padding:8px 9px!important;font-size:10px}.footer-extra-links{flex-wrap:wrap;gap:12px}}
