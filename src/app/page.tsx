@@ -7,36 +7,71 @@ const whatsapp = (message: string) => `https://wa.me/${phoneNumber}?text=${encod
 
 const vehicles = [
   {
-    name: "Mitsubishi Pajero",
-    tag: "SUV · Front view",
-    image: "/images/506803d5-9834-4436-9980-dac7d5f18f63.webp",
-    message: "Hello Hani Car Deals, I'm interested in the Mitsubishi Pajero. Please share its price and details.",
+    name: "Vehicle 01",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-01.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 01. Please share its make, model, price and availability.",
   },
   {
-    name: "Toyota Fielder",
-    tag: "Wagon · Rear view",
-    image: "/images/427f032d-7eb2-4463-b619-79caba9e6a43.webp",
-    message: "Hello Hani Car Deals, I'm interested in the Toyota Fielder. Please share its price and details.",
+    name: "Vehicle 02",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-02.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 02. Please share its make, model, price and availability.",
   },
   {
-    name: "BMW X5",
-    tag: "Turbo Diesel · Promotional listing",
-    price: "KSh 10.8M",
-    image: "/images/00045d9a-1762-4abc-befc-ef10be41c186.webp",
-    message: "Hello Hani Car Deals, I'm interested in the BMW X5 advertised at KSh 10.8M. Please confirm availability and details.",
+    name: "Vehicle 03",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-03.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 03. Please share its make, model, price and availability.",
   },
   {
-    name: "Mitsubishi Pajero",
-    tag: "SUV · Rear view",
-    image: "/images/28f89ad1-0290-46ea-beb7-408362e4ebbf.webp",
-    message: "Hello Hani Car Deals, I'd like more details about the Mitsubishi Pajero.",
+    name: "Vehicle 04",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-04.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 04. Please share its make, model, price and availability.",
   },
   {
-    name: "BMW X5",
-    tag: "SUV · Rear view",
-    image: "/images/d75946b7-499c-4da0-b76d-2317ee1ed8ad.webp",
-    message: "Hello Hani Car Deals, I'd like more details about the BMW X5.",
+    name: "Vehicle 05",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-05.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 05. Please share its make, model, price and availability.",
   },
+  {
+    name: "Vehicle 06",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-06.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 06. Please share its make, model, price and availability.",
+  },
+  {
+    name: "Vehicle 07",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-07.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 07. Please share its make, model, price and availability.",
+  },
+  {
+    name: "Vehicle 08",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-08.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 08. Please share its make, model, price and availability.",
+  },
+  {
+    name: "Vehicle 09",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-09.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 09. Please share its make, model, price and availability.",
+  },
+  {
+    name: "Vehicle 10",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-10.jpg",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 10. Please share its make, model, price and availability.",
+  },
+  {
+    name: "Vehicle 11",
+    tag: "Featured vehicle · Details on enquiry",
+    image: "/images/car-11.png",
+    message: "Hello Hani Car Deals, I'm interested in Vehicle 11. Please share its make, model, price and availability.",
+  }
 ];
 
 function WhatsAppIcon({ size = 20 }: { size?: number }) {
