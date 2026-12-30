@@ -51,3 +51,12 @@
 .search-glass:after{content:'';position:absolute;width:13px;height:5px;background:#555b5d;border-radius:4px;right:-10px;bottom:-5px;transform:rotate(48deg)}
 @media(max-width:760px){.search-row{align-items:flex-start;flex-direction:column}.search-control{width:100%;height:54px}}
 @media(max-width:480px){.search-control{height:52px;border-radius:16px;padding-left:15px}.search-control input{font-size:13px}}
+
+/* Frosted-glass search bar finish */
+.search-control{background:linear-gradient(135deg,rgba(255,255,255,.30),rgba(220,240,245,.10) 48%,rgba(255,255,255,.20));border:1px solid rgba(255,255,255,.62);border-top-color:rgba(255,255,255,.9);border-left-color:rgba(255,255,255,.72);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 1px 1px rgba(255,255,255,.72),inset 0 -1px 2px rgba(255,255,255,.12),0 12px 28px rgba(0,0,0,.22),0 0 0 1px rgba(255,255,255,.08)}
+.search-control:before{content:'';position:absolute;inset:1px;border-radius:15px;background:linear-gradient(110deg,rgba(255,255,255,.25),transparent 42%,rgba(255,255,255,.08));pointer-events:none}
+.search-control input{position:relative;z-index:1;color:#f8f7f2}
+.search-control input::placeholder{color:rgba(245,248,248,.78)}
+.search-glass{z-index:2;border-color:rgba(255,255,255,.94);box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.search-glass:after{background:rgba(255,255,255,.96);box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.search-control:focus-within{border-color:rgba(241,207,132,.9);box-shadow:inset 0 1px 1px rgba(255,255,255,.75),0 0 0 4px rgba(230,184,92,.17),0 14px 32px rgba(0,0,0,.28)}
