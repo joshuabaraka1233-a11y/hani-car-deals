@@ -212,3 +212,14 @@
 @media(max-width:760px){
   .statement-keys img{padding:7px;border-radius:18px}
 }
+
+/* Remove the white image panel: blend the white background into the teal section */
+.statement-keys img{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:0!important;
+  mix-blend-mode:multiply;
+  filter:drop-shadow(0 16px 24px rgba(0,0,0,.28));
+}
