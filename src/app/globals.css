@@ -309,3 +309,31 @@ html{scroll-behavior:smooth}
   html{scroll-behavior:auto}
   .reveal-ready .scroll-reveal,.hero-content,.hero-brand-emblem{opacity:1;transform:none;animation:none;transition:none;will-change:auto}
 }
+
+
+/* Centre the Hani emblem within the open right-hand hero column */
+.hero-brand-emblem{
+  left:75%;
+  right:auto;
+  top:50%;
+  transform:translate(-50%,-50%);
+}
+@media(max-width:760px){
+  .hero-brand-emblem{
+    left:50%;
+    right:auto;
+    top:auto;
+    bottom:34px;
+    transform:translateX(-50%);
+    width:132px;
+  }
+}
+@media(max-width:480px){
+  .hero-brand-emblem{
+    left:50%;
+    right:auto;
+    bottom:28px;
+    transform:translateX(-50%);
+    width:104px;
+  }
+}
